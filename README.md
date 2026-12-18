@@ -4,6 +4,8 @@
 
 **在线示例：<https://wenxixixi-miao.github.io/interactive-christmas-tree/>**
 
+![互动圣诞树预览](./docs/preview.jpg)
+
 > 手机建议用系统浏览器（Safari / Chrome）打开；手势控制需要 HTTPS 并授权摄像头。
 
 ## 功能
